@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-40 -40 686.0 500.0" font-family="sans-serif" font-size="16">
-<rect width="606.0" height="420.0" fill="#333"/>
-<rect x="9" y="9" width="315" height="402" fill="#f6f3ec"/>
-<text x="167" y="210" text-anchor="middle">Living and kitchen</text><text x="167" y="230" text-anchor="middle" fill="#777">35.2 m²</text>
-<rect x="342" y="9" width="255" height="192" fill="#f6f3ec"/>
-<text x="470" y="105" text-anchor="middle">Bedroom</text><text x="470" y="125" text-anchor="middle" fill="#777">13.6 m²</text>
-<rect x="342" y="219" width="103" height="192" fill="#f6f3ec"/>
-<text x="394" y="315" text-anchor="middle">Bath</text><text x="394" y="335" text-anchor="middle" fill="#777">5.5 m²</text>
-<rect x="464" y="219" width="134" height="192" fill="#f6f3ec"/>
-<text x="530" y="315" text-anchor="middle">Entrance</text><text x="530" y="335" text-anchor="middle" fill="#777">7.1 m²</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-40 -40 728.0 500.0" font-family="sans-serif" font-size="16">
+<rect width="648.0" height="420.0" fill="#333"/>
+<rect x="9" y="9" width="338" height="402" fill="#f6f3ec"/>
+<text x="178" y="210" text-anchor="middle">Living and kitchen</text><text x="178" y="230" text-anchor="middle" fill="#777">37.8 m²</text>
+<rect x="365" y="9" width="274" height="192" fill="#f6f3ec"/>
+<text x="502" y="105" text-anchor="middle">Bedroom</text><text x="502" y="125" text-anchor="middle" fill="#777">14.6 m²</text>
+<rect x="365" y="219" width="112" height="192" fill="#f6f3ec"/>
+<text x="421" y="315" text-anchor="middle">Bath</text><text x="421" y="335" text-anchor="middle" fill="#777">6.0 m²</text>
+<rect x="495" y="219" width="144" height="192" fill="#f6f3ec"/>
+<text x="567" y="315" text-anchor="middle">Entrance</text><text x="567" y="335" text-anchor="middle" fill="#777">7.7 m²</text>
 </svg>
