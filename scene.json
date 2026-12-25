@@ -1,1 +1,1 @@
-{"size": [960, 540], "width": 7.0, "length": 10.1, "eave": 2.8, "ridge": 4.92, "overhang": 0.45, "windows": 4, "wall": [0.8, 0.6, 0.59], "roof": [0.42, 0.17, 0.19], "trees": [[-8, 4, 6], [9, 10, 4]], "orbit": -17, "distance": 19.9, "height": 3.6, "fov": 48, "sun": [64, 50]}
+{"size": [960, 540], "width": 7.0, "length": 10.1, "eave": 2.8, "ridge": 4.92, "overhang": 0.45, "windows": 4, "wall": [0.6, 0.75, 0.51], "roof": [0.42, 0.17, 0.19], "trees": [[-8, 4, 6], [9, 10, 4]], "orbit": -17, "distance": 19.9, "height": 3.6, "fov": 48, "sun": [64, 50]}
